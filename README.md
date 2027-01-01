@@ -34,7 +34,6 @@
 - 🎓 Final Year **B.E. Computer Science Engineering** student at **CBIT, Hyderabad**
 - 🤖 Passionate about **Artificial Intelligence, Computer Vision & Machine Learning**
 - 🌐 Full Stack Developer with hands-on experience in **MERN Stack**
-- ☁️ Exploring **.NET** and **Backend Architecture**
 - 📚 Currently improving  **DSA**, and **Software Engineering**
 - 🚀 Love building software that solves real-world problems
 
